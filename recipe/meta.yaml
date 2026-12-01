@@ -1,13 +1,13 @@
 {% set name = "doubleml" %}
-{% set version = "0.11.4" %}
+{% set version = "0.11.5" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/D/DoubleML/{{ name }}-{{ version }}.tar.gz
-  sha256: 352641af0c876f54a7def36fa078cdcba171fb4221c28a7fdff6e710c72d485f
+  url: https://files.pythonhosted.org/packages/source/D/DoubleML/{{ name }}-{{ version }}.tar.gz
+  sha256: 7df6b207a8acccd7110baed31ecb288bd9e4656303c7a685a68ce10ee28cb2cd
 
 build:
   number: 0
